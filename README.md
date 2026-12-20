@@ -9,7 +9,7 @@ Seluruh pengembangan repositori ini mengikuti aturan ketat pada [SKILL.md](./SKI
 ## 1. About The Project & Visual Direction
 
 ### Profil Singkat
-- **Pemilik:** Aidil Az (`Aidil` / `Al Qadri Az` pada Hero lockup)
+- **Pemilik:** Aidil Az (`Aidil Al Qadri Az` pada Hero lockup)
 - **Role:** Computer Engineering Student, Designer, Web Development
 - **Bahasa Antarmuka:** Inggris (`lang="en"`)
 - **Tujuan:** Menyajikan proyek unggulan, kapabilitas rekayasa perangkat lunak, dan eksplorasi antarmuka secara jelas tanpa mengorbankan kecepatan muat maupun keterbacaan.
@@ -85,7 +85,7 @@ Seluruh konten UI dan data di `src/data/*.ts` disajikan dalam Bahasa Inggris dar
 
 ```text
 PortofolioVibe/
-├── public/                     # Aset statis publik (favicon.svg)
+├── public/                     # Aset statis publik (favicon AJ & _redirects Cloudflare)
 ├── src/
 │   ├── assets/
 │   │   └── images/             # Aset gambar lokal (hero-silhouette.png & sumber asli)
